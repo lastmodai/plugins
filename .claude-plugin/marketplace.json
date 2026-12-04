@@ -1,0 +1,15 @@
+{
+  "name": "lastmod",
+  "description": "The Lastmod plugin: the Lastmod MCP server and skills for Claude.",
+  "owner": {
+    "name": "Lastmod",
+    "url": "https://www.lastmod.ai"
+  },
+  "plugins": [
+    {
+      "name": "lastmod",
+      "source": "./plugins/lastmod",
+      "description": "Opportunities, tasks and measured results for your websites, and how often AI assistants mention them. Read-only by default."
+    }
+  ]
+}
