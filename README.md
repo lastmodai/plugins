@@ -20,7 +20,8 @@ Claude asks you to sign in to Lastmod the first time it calls a Lastmod tool.
 - Connect an AI assistant: https://www.lastmod.ai/en/connect-ai-assistant
 - Developer documentation: https://developers.lastmod.ai
 - Privacy: https://www.lastmod.ai/en/privacy
-- Support: support@lastmod.ai
+- Terms: https://www.lastmod.ai/en/terms
+- Support: support@lastmod.ai (https://www.lastmod.ai/en/contact)
 
 ## About this repository
 
@@ -28,4 +29,4 @@ The files here are generated from the Lastmod source and published as a whole; c
 repository are overwritten at the next release. Questions and problems are welcome as an issue. `SHA256SUMS` lists a
 digest for every file.
 
-Version 1.5.1.
+Version 1.5.2.

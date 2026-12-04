@@ -36,3 +36,4 @@ caused it. An AI engine that could not be measured is not a zero.
 - Developer documentation: https://developers.lastmod.ai
 - Privacy: https://www.lastmod.ai/en/privacy
 - Terms: https://www.lastmod.ai/en/terms
+- Support: https://www.lastmod.ai/en/contact
