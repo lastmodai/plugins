@@ -6,6 +6,12 @@ This plugin connects Claude to the Lastmod MCP server and adds 5 skills that tel
 Lastmod tools to use for common questions. You need a Lastmod account; you sign in once with OAuth when Claude first
 calls a Lastmod tool. The connection is read-only unless you grant write access when you sign in.
 
+## Install
+
+```
+/plugin install lastmod --marketplace lastmodai/plugins
+```
+
 ## Skills
 
 - `lastmod-ai-visibility`: Explain how often AI engines mention and cite a website. Use when asked about AI visibility, which engines name the site, which topics are missing, or visits from AI assistants.

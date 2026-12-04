@@ -14,10 +14,18 @@ plus 5 skills. Details: [plugins/lastmod](plugins/lastmod/README.md).
 
 Claude asks you to sign in to Lastmod the first time it calls a Lastmod tool.
 
+## Links
+
+- Website: https://www.lastmod.ai
+- Connect an AI assistant: https://www.lastmod.ai/en/connect-ai-assistant
+- Developer documentation: https://developers.lastmod.ai
+- Privacy: https://www.lastmod.ai/en/privacy
+- Support: support@lastmod.ai
+
 ## About this repository
 
 The files here are generated from the Lastmod source and published as a whole; changes made directly in this
 repository are overwritten at the next release. Questions and problems are welcome as an issue. `SHA256SUMS` lists a
 digest for every file.
 
-Version 1.5.0.
+Version 1.5.1.

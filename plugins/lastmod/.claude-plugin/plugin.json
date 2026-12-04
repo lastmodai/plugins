@@ -1,6 +1,6 @@
 {
   "name": "lastmod",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Opportunities, tasks and measured results for your websites, and how often AI assistants mention them. Read-only by default.",
   "author": {
     "name": "Lastmod",
@@ -15,5 +15,7 @@
     "ai-visibility",
     "search-console",
     "website"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.lastmod.ai/en/privacy"
 }
