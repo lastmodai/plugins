@@ -14,6 +14,23 @@ plus 5 skills. Details: [plugins/lastmod](plugins/lastmod/README.md).
 
 Claude asks you to sign in to Lastmod the first time it calls a Lastmod tool.
 
+## Install in Gemini CLI
+
+```
+gemini extensions install https://github.com/lastmodai/plugins
+```
+
+The extension (`gemini-extension.json` and `skills/` in the root of this repository) adds the same MCP server and
+skills. Gemini CLI opens your browser to sign in to Lastmod the first time it connects.
+
+## Kiro and Cursor
+
+The folder [plugins/lastmod](plugins/lastmod) is also a plugin in the open Agent Plugins format
+(`plugin.json`, `mcp.json`, `skills/`), which Kiro installs as a power. For Cursor, `.cursor-plugin/marketplace.json`
+points to the same folder. Both clients ask you to sign in to Lastmod when they first connect.
+
+In every client the connection is read-only unless you grant write access when you sign in.
+
 ## Links
 
 - Website: https://www.lastmod.ai
@@ -29,4 +46,4 @@ The files here are generated from the Lastmod source and published as a whole; c
 repository are overwritten at the next release. Questions and problems are welcome as an issue. `SHA256SUMS` lists a
 digest for every file.
 
-Version 1.6.0.
+Version 1.6.1.

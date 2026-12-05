@@ -1,0 +1,11 @@
+{
+  "name": "lastmod",
+  "version": "1.6.1",
+  "description": "Opportunities, tasks and measured results for your websites, and how often AI assistants mention them. Read-only by default.",
+  "mcpServers": {
+    "lastmod": {
+      "type": "http",
+      "url": "https://api.lastmod.ai/mcp"
+    }
+  }
+}

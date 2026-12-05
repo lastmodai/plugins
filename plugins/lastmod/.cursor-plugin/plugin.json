@@ -1,0 +1,20 @@
+{
+  "name": "lastmod",
+  "version": "1.6.1",
+  "description": "Opportunities, tasks and measured results for your websites, and how often AI assistants mention them. Read-only by default.",
+  "author": {
+    "name": "Lastmod",
+    "email": "support@lastmod.ai"
+  },
+  "homepage": "https://www.lastmod.ai/en/connect-ai-assistant",
+  "repository": "https://github.com/lastmodai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "lastmod",
+    "mcp",
+    "ai-visibility",
+    "search-console",
+    "website"
+  ],
+  "logo": ".claude-plugin/icon.png"
+}
