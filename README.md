@@ -29,4 +29,4 @@ The files here are generated from the Lastmod source and published as a whole; c
 repository are overwritten at the next release. Questions and problems are welcome as an issue. `SHA256SUMS` lists a
 digest for every file.
 
-Version 1.5.2.
+Version 1.6.0.
