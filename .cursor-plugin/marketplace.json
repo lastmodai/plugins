@@ -5,14 +5,14 @@
     "email": "support@lastmod.ai"
   },
   "metadata": {
-    "description": "The Lastmod plugin: the Lastmod MCP server and skills.",
-    "version": "1.6.1"
+    "description": "Lastmod, the proof layer for websites: the Lastmod MCP server and skills.",
+    "version": "1.6.2"
   },
   "plugins": [
     {
       "name": "lastmod",
       "source": "./plugins/lastmod",
-      "description": "Opportunities, tasks and measured results for your websites, and how often AI assistants mention them. Read-only by default."
+      "description": "The proof layer for websites: opportunities, tasks and measured results for your websites, and how often AI assistants mention them. Read-only by default."
     }
   ]
 }

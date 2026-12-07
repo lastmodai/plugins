@@ -1,7 +1,7 @@
 {
   "name": "lastmod",
-  "version": "1.6.1",
-  "description": "Opportunities, tasks and measured results for your websites, and how often AI assistants mention them. Read-only by default.",
+  "version": "1.6.2",
+  "description": "The proof layer for websites: opportunities, tasks and measured results for your websites, and how often AI assistants mention them. Read-only by default.",
   "mcpServers": {
     "lastmod": {
       "type": "http",
