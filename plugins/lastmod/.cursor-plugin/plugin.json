@@ -1,6 +1,6 @@
 {
   "name": "lastmod",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "description": "The proof layer for websites: opportunities, tasks and measured results for your websites, and how often AI assistants mention them. Read-only by default.",
   "author": {
     "name": "Lastmod",
@@ -16,5 +16,5 @@
     "search-console",
     "website"
   ],
-  "logo": ".claude-plugin/icon.png"
+  "logo": "https://www.lastmod.ai/apple-touch-icon.png"
 }
