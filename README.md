@@ -3,7 +3,7 @@
 Lastmod (lastmod.ai) is the proof layer for websites: it finds what a site should change to be found in search engines and AI assistants, looks for the change on the live page, and measures what changed afterwards.
 
 This repository is the plugin marketplace for Lastmod. It holds one plugin, `lastmod`: the Lastmod MCP server
-plus 5 skills. Details: [plugins/lastmod](plugins/lastmod/README.md).
+plus 6 skills. Details: [plugins/lastmod](plugins/lastmod/README.md).
 
 ## Install in Claude Code
 
@@ -53,7 +53,7 @@ Start with `list_websites`: the other tools need the website id it returns. With
 
 - list opportunities (what a site should change), with reasoning, evidence and confidence, and turn one into a task;
 - follow tasks and mark one done, which starts the measurement of what changed afterwards;
-- read results, KPIs and search performance over time, each result with a confidence band;
+- read results, KPIs and search performance over time, each result with a reliability band;
 - see how often AI assistants mention a website, the questions measured and the competitors named;
 - read Lastmod's crawl evidence for a page and the site audit findings, and request a recrawl.
 
@@ -75,4 +75,4 @@ The files here are generated from the Lastmod source and published as a whole; c
 repository are overwritten at the next release. Questions and problems are welcome as an issue. `SHA256SUMS` lists a
 digest for every file.
 
-Version 1.6.4.
+Version 1.6.5.
