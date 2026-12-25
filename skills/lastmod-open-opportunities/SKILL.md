@@ -13,7 +13,7 @@ Use the Lastmod connection. This skill only reads; it changes nothing in Lastmod
 4. When the person asks about one page ("why was this page flagged", "what does Lastmod see on it"), call `get_page_evidence` with the full page url. It brings together the latest crawl state, the history of changes to the page, the open findings, the open opportunities and the running tasks on it.
 5. Some opportunities start from the competitors the customer listed. When the person asks which competitors Lastmod uses, call `get_competitors`.
 
-Order by the priority and effort that Lastmod returned. Show for each: the page, the reason, the recommended action, the effort and the confidence score.
+Keep the order in which Lastmod returns them: the most important first, the same order as in the app. Show for each: the page, the reason, the recommended action, the effort and the confidence score.
 
 Rules:
 
