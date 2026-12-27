@@ -11,6 +11,7 @@ Use the Lastmod connection. This skill only reads; it changes nothing in Lastmod
 2. Call `list_results`. Use `from` and `to` for a period, and `band` to keep one reliability band when the person asks only for reliable results.
 3. For the page or task in question, call `list_tasks` to read the reason and the expected impact that were written down before the change.
 4. When the person wants the movement around the change, call `get_search_timeseries` for the period. Its markers show when a change was made.
+5. When the person asks how one kind of task has turned out on this website, call `get_type_track_record`. Report the counts with `measured`, say that types with too few measured tasks are left out, and do not turn them into a forecast.
 
 Report per result: the metric before and after, the relative change and the reliability band, and the window it was measured over (`baselineWindowStart`, `baselineWindowEnd` and `monitoringWindowEnd`).
 
