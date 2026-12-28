@@ -11,7 +11,8 @@ Use the Lastmod connection. This skill only reads; it changes nothing in Lastmod
 2. Call `get_ai_visibility` for the mentions and citations per engine.
 3. Call `get_visibility_themes` for the topics where engines answered without naming the website.
 4. Call `get_ai_referrals` for the visits that arrived from AI assistants (`days` is 7, 28 or 90).
-5. When asked how the measurement works or what is being asked, call `list_visibility_prompts` and `list_ai_visibility_rounds`.
+5. When asked what changed between two periods, call `get_ai_visibility_changes`. It lists what was recorded next to the figures; say that this coinciding is not a cause.
+6. When asked how the measurement works or what is being asked, call `list_visibility_prompts` and `list_ai_visibility_rounds`.
 
 Rules:
 
