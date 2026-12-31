@@ -23,6 +23,7 @@ Other changes, each only on request:
 - `create_task_from_opportunity` turns an opportunity into a task. The plan limits active tasks, and an opportunity that already has a task gives a conflict.
 - `update_task_status` with `TODO`, `IN_PROGRESS` or `CANCELLED` moves a task without starting a measurement. `CANCELLED` ends the task.
 - `dismiss_opportunity` takes an opportunity off the open list. Use the reason the person gave, and add a note only when they want one.
+- `add_visibility_prompts` adds a list of questions at once. It is a trial run until you pass `dry_run` false: show the outcome per question first.
 - `add_visibility_prompt`, `approve_visibility_prompts`, `retire_visibility_prompt` and `set_visibility_prompt_themes` manage the questions Lastmod asks AI engines. Tell the person which status came back: a suggested question is not asked or measured until it is approved. Pass `brand_name` only when the person gave or confirmed it.
 - `set_competitors` replaces the whole list. Read `get_competitors`, add the person's change to what came back and send the full list. Take the domains from the person only.
 - `add_website_event` records a campaign, price change, outage or similar that can disturb a measurement. Take the dates, the category and the scope from the person. It only makes a later result less certain. When `created` is false the event was already there: say so.
